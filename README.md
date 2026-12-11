@@ -3,6 +3,7 @@
 
 Multithreading & Docker Lab
 โครงสร้าง repo
+
 Multithreading/
 ├── images/
 ├── Multithreading.py      # แบบฝึกหัดที่ 1
@@ -16,6 +17,7 @@ Multithreading/
 │   ├── requirements.txt
 │   └── users.py
 └── README.md
+
 แบบฝึกหัดที่ 1: Multithreading
 
 ใช้ threading ดาวน์โหลดหลาย URL พร้อมกันด้วยไลบรารี requests แต่ละ thread จะพิมพ์ข้อความตอนเริ่มและตอนดาวน์โหลดเสร็จ พร้อม HTTP Status Code
